@@ -3,6 +3,17 @@
 All notable changes to LeapMotor Mate are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## 5.14.0 — 2026-12-26
+
+See [the notes](docs/releases/v5.14.0.md).
+
+- **Trips: wind and weather** ([#554](https://github.com/ProtossBlaster/leapmotor-mate/pull/554), @moknik).
+  A trip's page shows the weather of the drive, the wind with its gusts, and how much of it was headwind or
+  tailwind along the route. From Open-Meteo, for the trips already recorded too. It needs the elevation switch
+  on, and has a switch of its own below it.
+- **Automatic backup: a folder that is not a full path says what is wrong** ([#555](https://github.com/ProtossBlaster/leapmotor-mate/pull/555), @moknik),
+  and `//nas/share` is refused outside Windows, where it was taken for a local folder.
+
 ## 5.13.1 — 2026-12-22
 
 See [the notes](docs/releases/v5.13.1.md).
