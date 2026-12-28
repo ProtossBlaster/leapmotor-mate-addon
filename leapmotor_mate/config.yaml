@@ -24,6 +24,10 @@ arch:
 map:
   - type: data
     read_only: false
+  # Settings → Automatic backup writes here when asked: network storage added to Home Assistant with
+  # usage "Share" appears in it, so the copies can go straight to a NAS.
+  - type: share
+    read_only: false
 
 ingress: true
 ingress_port: 4000

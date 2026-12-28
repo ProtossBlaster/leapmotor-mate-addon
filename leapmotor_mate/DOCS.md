@@ -46,6 +46,20 @@ from the web UI under **Settings** — no YAML required.
   shows their state at a glance (MQTT does a live broker check), and your open/collapsed
   choice is saved on the server, so it's the same across reloads and devices.
 
+### Automatic backup
+
+**Settings → Automatic backup** writes a dated copy of the database once a day and keeps the newest
+ones. The folder has to be inside `/share` or `/data`:
+
+- **`/share`** — Home Assistant's shared folder, e.g. `/share/mate`. To send the copies to a **NAS**, add
+  it to Home Assistant first (**Settings → System → Storage → Add storage**, usage **Share**): it
+  appears in `/share` under the name you give it, so with the name `NAS` the folder is `/share/NAS/mate`.
+- **`/data`** — the add-on's own data, e.g. `/data/backup`. It leaves the machine only with Home
+  Assistant's own backups, when they include the add-on.
+
+Any other folder is inside the add-on, would be gone at its next update, and is refused. The add-on can
+read and write the whole shared folder; Mate writes there only what this setting asks for.
+
 ### Charge prices
 
 Set what each kWh costs on the dedicated **Charge Prices** page (💰 in the sidebar).
